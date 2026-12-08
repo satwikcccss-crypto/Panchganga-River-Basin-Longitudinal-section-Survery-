@@ -1,0 +1,42 @@
+ATTRIBUTION & DATA NOTES - Panchganga River Basin OSM extract
+================================================================
+Map data (c) OpenStreetMap contributors, available under the Open Database License (ODbL) 1.0 - https://www.openstreetmap.org/copyright . Retrieved via Overpass API on 2026-10-01; OSM database timestamp 2026-05-06T03:25:00Z.
+
+LICENCE  : Open Database License (ODbL) 1.0  https://opendatacommons.org/licenses/odbl/1-0/
+CREDIT   : Any map, figure or report using these layers must show "(c) OpenStreetMap contributors".
+SHARE-ALIKE: if you publish a derived DATABASE (e.g. a merged/edited layer), it must also be under ODbL.
+           Maps/figures made from it (produced works) need attribution only.
+Every feature carries osm_id, osm_type and osm_url (link back to its OSM object) and
+source = "(c) OpenStreetMap contributors, ODbL".
+
+CAVEATS
+- OSM is crowd-sourced: completeness and tagging vary. Many bridges/weirs have no name or height.
+- Bridges: one physical bridge can be several OSM ways (carriageways, approach spans, bridge polygon).
+  Use cluster_id to count/collapse them. xing_wtr = "yes" means the bridge lies within 30 m of an
+  OSM river/canal line (wtr_name / wtr_type give which one) - verify before use in the river profile.
+- Verify key structures (dam/weir crest levels, bridge deck levels) with field survey / DEM / Google Earth.
+- Failed query tiles (data may be missing there): none
+
+LAYERS (EPSG:32643 unless noted; lon/lat columns are WGS84)
+{
+  "weirs": 5,
+  "weirs_points": 5,
+  "dams": 10,
+  "dams_points": 10,
+  "bridges": 298,
+  "bridges_points": 298,
+  "waterways": 36
+}
+  bridges / weirs / dams : original geometry; *_points = one representative point per feature
+  waterways, roads, railway : clipped to basin buffer; poi : points
+FIELDS
+  osm_id, osm_type, osm_url  OSM object identifiers      kind     bridge|weir|dam|waterway|road|railway|poi
+  label   name or "Unnamed <kind>"                        name / name_en / name_mr / name_hi  OSM name tags
+  ref, operator, start_date, wikidata, wikipedia          OSM tags of the same name
+  bridge/man_made/br_struct/highway/railway/waterway/layer/material/maxweight/maxheight/width/lanes/
+  surface/oneway/access  (bridges) - OSM tags (br_struct = bridge:structure)
+  weir (weir type), dam (dam type), height, width, length_tag, seasonal - OSM tags
+  road_cat  National/State Highway (from ref NH/SH) or class-based category (roads)
+  len_m, area_m2  computed in EPSG:32643                 lon, lat  representative point, WGS84
+  cluster_id  groups split segments of one structure       fetched  retrieval date
+  all_tags (GPKG/CSV only) full OSM tag set as JSON

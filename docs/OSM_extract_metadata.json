@@ -1,0 +1,32 @@
+{
+  "title": "OSM extract - Panchganga River Basin",
+  "retrieved_utc": "2026-10-01T08:52:45.674326+00:00",
+  "osm_base_timestamp": "2026-05-06T03:25:00Z",
+  "overpass_hosts_used": [
+    "overpass-api.de",
+    "overpass.kumi.systems",
+    "overpass.private.coffee",
+    "z.overpass-api.de"
+  ],
+  "bbox_wgs84": [
+    73.72119,
+    16.30831,
+    74.64268,
+    16.92568
+  ],
+  "basin_buffer_m": 500,
+  "output_crs": "EPSG:32643",
+  "layers": {
+    "weirs": 5,
+    "weirs_points": 5,
+    "dams": 10,
+    "dams_points": 10,
+    "bridges": 298,
+    "bridges_points": 298,
+    "waterways": 36
+  },
+  "failed_tiles": [],
+  "license": "ODbL 1.0",
+  "attribution": "(c) OpenStreetMap contributors",
+  "suggested_citation": "Map data (c) OpenStreetMap contributors, available under the Open Database License (ODbL) 1.0 - https://www.openstreetmap.org/copyright . Retrieved via Overpass API on 2026-10-01; OSM database timestamp 2026-05-06T03:25:00Z."
+}

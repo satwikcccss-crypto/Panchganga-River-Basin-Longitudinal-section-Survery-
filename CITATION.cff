@@ -1,0 +1,55 @@
+cff-version: 1.2.0
+message: "If you use these data, maps or scripts, please cite them as below and credit Satwik K Udupi."
+title: "Panchganga River Basin: Longitudinal Profiles and Hydraulic Structures Atlas"
+abstract: >-
+  Engineering-grade longitudinal (L-section) profiles, hydraulic-structure inventories
+  (KT weirs, bridges, dams) and publication-quality maps for the Panchganga River and its
+  tributaries (Kasari, Bhogavati, Dhamani, Kumbhi, Tulasi, Jayanti Nala), Kolhapur district,
+  Maharashtra, India. Outputs of the DST-SERB project "IoT and Geoinformatics Based Flood
+  Monitoring and Prediction System".
+type: dataset
+authors:
+  - family-names: "Udupi"
+    given-names: "Satwik K"
+version: "1.0.0"
+date-released: "2026-12-08"
+license:
+  - MIT
+  - CC-BY-4.0
+repository-code: "https://github.com/satwikcccss-crypto/Panchganga-River-Basin-"
+url: "https://github.com/satwikcccss-crypto/Panchganga-River-Basin-"
+keywords:
+  - Panchganga River
+  - Krishna basin
+  - longitudinal profile
+  - L-section
+  - KT weir
+  - flood monitoring
+  - hydrology
+  - GIS
+  - cartography
+  - Kolhapur
+  - Maharashtra
+references:
+  - type: article
+    authors:
+      - family-names: "Hawker"
+        given-names: "Laurence"
+      - family-names: "Uhe"
+        given-names: "Peter"
+      - family-names: "Paulo"
+        given-names: "Luntadila"
+      - family-names: "Sosa"
+        given-names: "Jeison"
+      - family-names: "Savage"
+        given-names: "James"
+      - family-names: "Sampson"
+        given-names: "Christopher"
+      - family-names: "Neal"
+        given-names: "Jeffrey"
+    title: "A 30 m global map of elevation with forests and buildings removed"
+    journal: "Environmental Research Letters"
+    volume: 17
+    start: "024016"
+    year: 2022
+    doi: "10.1088/1748-9326/ac4d4f"

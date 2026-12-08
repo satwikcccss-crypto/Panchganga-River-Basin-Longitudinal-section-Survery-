@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+PANCHGANGA_RIVER_BASIN_ATLAS/
+input_data/
+_scratch/
+*.zip
+.DS_Store

@@ -1,0 +1,6 @@
+osm_id,label,weir_tag,lon,lat,nearest_river,dist_to_centreline_m,chainage_if_assigned_km,nearest_KT_weir,classification,assignment,z_dem_m
+244711457,Unnamed weir,,73.865712,16.329858,Bhogavati River,13374.9,,,Generic OSM weir - NOT confirmed as KT weir,Not assigned - off study centrelines,618.99
+672488766,Unnamed weir,,73.903213,16.722322,Kasari River,4864.9,,,Generic OSM weir - NOT confirmed as KT weir,Not assigned - off study centrelines,560.83
+700414456,Unnamed weir,,73.983294,16.778988,Kasari River,1260.3,,,Generic OSM weir - NOT confirmed as KT weir,Not assigned - off study centrelines,552.19
+700414459,Unnamed weir,,73.952168,16.802246,Kasari River,4100.5,,,Generic OSM weir - NOT confirmed as KT weir,Not assigned - off study centrelines,574.04
+700414460,Unnamed weir,,73.964333,16.791461,Kasari River,3299.2,,,Generic OSM weir - NOT confirmed as KT weir,Not assigned - off study centrelines,559.71

@@ -1,0 +1,19 @@
+criterion_no,criterion,result,evidence
+1,Every river represented from defined origin to downstream endpoint,PASS (qualified),All 7 run from the upstream limit of the supplied centreline to a verified junction (gaps 0.3-14.5 m; Panchganga 109 m from OSM Krishna line). Supplied lines do NOT reach Western Ghats sources (issue V-register) - client decision.
+2,River lengths consistent with authoritative geometry,PASS,Table length = cumulative length of engineering geometry for all rivers (max diff 0.00e+00 m); only change vs original: Panchganga -60 m from removal of one back-track spike vertex (correction_log.csv).
+3,Chainage increases continuously downstream,PASS,Strictly increasing sample chainage; structure map numbers ordered by chainage on every river.
+4,Elevation profiles retain original observations,PASS,z_dem_centreline_m (raw bilinear DEM on the centreline) and z_corridor_min_m (channel-terrain samples) stored every 30 m for every river; channel-terrain samples plotted on every profile.
+5,Profile falls continuously downstream; tributaries meet the receiving river at the same level,PASS,Strict decrease on all 7 rivers: True; junction levels equal: True. Fitted line departs from the cleaned DEM median by at most 6.3 m (Tulasi junction closure); 149 samples lie outside the raw observed range (head/confluence extension and closure).
+6,River names consistent throughout,PASS,Only the 7 standard names appear in all tables; folders/files use the 01_..07_ stems; source spellings kept only in source_name/kml_folder.
+7,Bridges classified; duplicate OSM features identified,PASS,"74 OSM features on centrelines -> 68 cluster_id groups; 30 bridges flagged as probable weir decks; 3 clusters matched by two KML names flagged (T04, T04b, T06)."
+8,KT weirs distinguished from generic OSM weirs,PASS,"51 KT weirs from project KML (T03); 5 OSM weirs in separate inventory T05b, none within 150 m of a study centreline."
+9,Structure assignments have documented snapping distances,PASS,snap_dist_m and assignment method present for all 129 assigned structures (T06).
+10,Statistical calculations reproducible,PASS,Scripts s01-s09 regenerate every table/figure from the original archive (08_SOURCE_CODE_AND_PROJECT); parameters in config.py.
+11,Consolidated profiles correspond to correct rivers,PASS,Fig 2/3 drawn from the same per-river arrays as Fig 6.n; colours from the single river registry.
+12,Geographical maps use appropriate basemaps,PASS (qualified),FABDEM hillshade + muted tint clipped to basin (no web tiles: network access unavailable in the processing environment).
+13,No text or graphical elements overlap,PASS (text automated; symbols visual),Automated text-box intersection test on all 30 final figures: 0 overlaps (QC_text_overlap_register.csv); atlas pages rasterised and inspected (E07); scale-bar clipping on Maps 5.6/5.7 found and fixed.
+14,"Legends, scale bars, north arrows correctly positioned",PASS,Scale bar length computed from projected extent and free width; north arrow on every map; legends outside map frames.
+15,Consistent Times New Roman typography,QUALIFIED,Times New Roman is not installed in the processing environment; Liberation Serif (metric-compatible with Times New Roman) embedded in all PDFs. style.py selects Times New Roman automatically when installed - re-run to substitute.
+16,OSM attribution and licensing retained,PASS,"""(c) OpenStreetMap contributors, ODbL 1.0"" on every map and in metadata; derived OSM-based layers in GPKG remain ODbL."
+17,"Every final figure has title, subtitle and number",PASS,"Figure 1-5, 6.1-6.7, 7.1-7.7, Map 1-4, Map 5.1-5.7 (32-page atlas)."
+18,All outputs saved in appropriate directories,PASS,Directory structure 01-08 as specified.

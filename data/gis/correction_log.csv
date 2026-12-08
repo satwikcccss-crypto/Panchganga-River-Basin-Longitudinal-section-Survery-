@@ -1,0 +1,9 @@
+river,item,before,after,reason
+Panchganga River,spike vertex removed,vertex at chainage 10.146 km (back-track 221 m / 30 m),removed,direction reversal (>154 deg) - digitising back-track
+Panchganga River,cartographic geometry,2804 vertices,"3448 vertices, max deviation 39.9 m",display smoothing only; never used for chainage
+Kasari River,cartographic geometry,24999 vertices,"5592 vertices, max deviation 5.7 m",display smoothing only; never used for chainage
+Bhogavati River,cartographic geometry,23121 vertices,"5948 vertices, max deviation 8.6 m",display smoothing only; never used for chainage
+Dhamani River,cartographic geometry,13411 vertices,"3800 vertices, max deviation 5.0 m",display smoothing only; never used for chainage
+Kumbhi River,cartographic geometry,8838 vertices,"3104 vertices, max deviation 5.0 m",display smoothing only; never used for chainage
+Tulasi River,cartographic geometry,10937 vertices,"3128 vertices, max deviation 4.1 m",display smoothing only; never used for chainage
+Jayanti Nala,cartographic geometry,5768 vertices,"1184 vertices, max deviation 7.4 m",display smoothing only; never used for chainage

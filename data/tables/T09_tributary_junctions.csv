@@ -1,0 +1,8 @@
+tributary,receiving_channel,junction_chainage_on_receiving_km,gap_between_lines_m,lon,lat,confluence_locality,locality_source
+Panchganga River,"Krishna River (OSM, outside study set)",,109.3,74.60141022480481,16.689273400211274,"Narsinhwadi (Nrusinhwadi), Krishna River","Panchganga basin concept note (Mahamitra), list supplied by client 2026-11-23"
+Kasari River,Panchganga River,0.0,6.5,74.17890949006602,16.73480468279429,Prayag Chikhali (Prayag Sangam),"Panchganga basin concept note (Mahamitra), list supplied by client 2026-11-23"
+Bhogavati River,Kasari River,74.289,14.5,74.17892491357937,16.734934730629085,,
+Dhamani River,Bhogavati River,64.711,0.3,74.11992001436718,16.661512673095025,near Bahireshwar,"Panchganga basin concept note (Mahamitra), list supplied by client 2026-11-23"
+Kumbhi River,Dhamani River,35.13,2.2,74.03384063433205,16.69335485576204,near Bahireshwar,"Panchganga basin concept note (Mahamitra), list supplied by client 2026-11-23"
+Tulasi River,Bhogavati River,60.71,4.3,74.13924191044748,16.646128540608036,near Bid (Beed),"Panchganga basin concept note (Mahamitra), list supplied by client 2026-11-23"
+Jayanti Nala,Panchganga River,6.694,1.1,74.219087621069,16.709937543436386,,

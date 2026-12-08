@@ -1,0 +1,79 @@
+{
+ "sample_interval_m": 30.0,
+ "table_interval_m": 500.0,
+ "median_window_samples": 11,
+ "baseline_window_samples": 61,
+ "offchannel_threshold_m": 1.5,
+ "reach_km": 5.0,
+ "snapping": {
+  "kt_cross_m": 0.0,
+  "kt_offset_max_m": 100.0,
+  "bridge_cross_m": 0.0,
+  "bridge_offset_max_m": 50.0,
+  "dam_max_m": 500.0,
+  "osm_weir_max_m": 150.0,
+  "same_bridge_chainage_m": 60.0,
+  "kml_osm_match_m": 150.0
+ },
+ "screening_height_m": 3.0,
+ "rivers": [
+  {
+   "no": 1,
+   "name": "Panchganga River",
+   "stem": "01_Panchganga_River",
+   "kml": "Panchganga_River",
+   "ktfolder": "Panchganga_River",
+   "color": "#2a78d6"
+  },
+  {
+   "no": 2,
+   "name": "Kasari River",
+   "stem": "02_Kasari_River",
+   "kml": "Kasari_River",
+   "ktfolder": "Kasari_River",
+   "color": "#eb6834"
+  },
+  {
+   "no": 3,
+   "name": "Bhogavati River",
+   "stem": "03_Bhogavati_River",
+   "kml": "Bhogavati_River",
+   "ktfolder": "Bhogavati_River",
+   "color": "#1baf7a"
+  },
+  {
+   "no": 4,
+   "name": "Dhamani River",
+   "stem": "04_Dhamani_River",
+   "kml": "Dhamani_River",
+   "ktfolder": "Dhamni_River",
+   "color": "#6250d6"
+  },
+  {
+   "no": 5,
+   "name": "Kumbhi River",
+   "stem": "05_Kumbhi_River",
+   "kml": "Kumbhi_River",
+   "ktfolder": "Kumbhi_ River",
+   "color": "#008300"
+  },
+  {
+   "no": 6,
+   "name": "Tulasi River",
+   "stem": "06_Tulasi_River",
+   "kml": "Tulasi_River",
+   "ktfolder": "Tulasii_River",
+   "color": "#c98500"
+  },
+  {
+   "no": 7,
+   "name": "Jayanti Nala",
+   "stem": "07_Jayanti_Nala",
+   "kml": "Jayanti nala",
+   "ktfolder": null,
+   "color": "#e34948"
+  }
+ ],
+ "crs": "EPSG:32643",
+ "vertical_reference": "EGM2008 (FABDEM)"
+}
